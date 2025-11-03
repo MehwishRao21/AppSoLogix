@@ -4,12 +4,13 @@ import DesignStudioHero from "@/components/hero/DesignStudioHero";
 import ModernAgencyBrand from "@/components/brand/ModernAgencyBrand";
 import DigitalMarketingAbout from "@/components/about/DigitalMarketingAbout";
 // import DigitalMarketingProtfolio from "@/components/portfolio/DigitalMarketingProtfolio";
-// import DigitalAgencyTestimonial from "@/components/testimonial/DigitalAgencyTestimonial";
+import AboutTestimonial from "@/components/testimonial/AboutTestimonial";
 import DigitalMarketingWorkflow from "@/components/workflow/DigitalMarketingWorkflow";
 // import DigitalMarketingPrice from "@/components/price/DigitalMarketingPrice";
 import DesignStudioBlog from "@/components/blog/DesignStudioBlog";
 import DesignStudioProtfolio from "@/components/portfolio/DesignStudioProtfolio";
 import ServiceElementV2 from "@/components/service/ServiceElementV2";
+import DesignStudioFeature from "@/components/feature/DesignStudioFeature";
 
 export default function DigitalMarketing() {
   return (
@@ -23,11 +24,11 @@ export default function DigitalMarketing() {
         <RootLayout header="header4" footer="footer5">
           <DesignStudioHero /> 
          
-          <DigitalMarketingAbout />
+          <DesignStudioFeature />
           
-          {/* <DigitalMarketingProtfolio /> */}
+          <AboutTestimonial /> 
           <DesignStudioProtfolio />
-          {/* <DigitalAgencyTestimonial /> */}
+          {/* <DigitalAgencyTestimonial />  */}
           <ModernAgencyBrand />
           <ServiceElementV2 />
           <DigitalMarketingWorkflow />

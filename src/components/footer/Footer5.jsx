@@ -1,5 +1,6 @@
-import { FreeMode, Autoplay } from "swiper";
 import { Swiper, SwiperSlide } from "swiper/react";
+import { FreeMode, Autoplay } from "swiper/modules";
+
 import ArrowRight from "../../../public/assets/imgs/portfolio/11/arrow-right.png";
 import Link from "next/link";
 import Image from "next/image";
@@ -7,7 +8,7 @@ import Image from "next/image";
 // Import Swiper styles
 import "swiper/css";
 import "swiper/css/autoplay";
-import "swiper/css/free-mode";
+import "swiper/css/free-mode";     
 import { useEffect, useRef } from "react";
 
 export default function Footer5() {
